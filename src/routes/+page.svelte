@@ -1,6 +1,4 @@
 <script>
-<<<<<<< HEAD
-
 let books = [];
 // ===== ADD BOOK FUNCTIONALITY START =====
 let title = "";
@@ -118,7 +116,7 @@ class="bg-red-500 text-white px-3 py-1 rounded hover:bg-red-600"
 {/if}
 </div>
 {/each}
-=======
+<script>
   let books = [];
 
   // ===== ADD BOOK FUNCTIONALITY START =====
@@ -254,5 +252,6 @@ class="bg-red-500 text-white px-3 py-1 rounded hover:bg-red-600"
       {/if}
     </div>
   {/each}
->>>>>>> origin/release_v1.0
+
+</div>
 </div>
